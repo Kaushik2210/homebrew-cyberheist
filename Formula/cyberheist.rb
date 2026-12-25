@@ -3,8 +3,8 @@ class Cyberheist < Formula
 
   desc "Terminal puzzle game set in a fictional cyberpunk city"
   homepage "https://github.com/Kaushik2210/CYBERHEIST"
-  url "https://files.pythonhosted.org/packages/source/c/cyberheist/cyberheist-0.9.1.tar.gz"
-  sha256 "94567a282b731c0f6fe279b3bb02941487e840e5ba28e8d6b7bff7b02ece90d0"
+  url "https://files.pythonhosted.org/packages/source/c/cyberheist/cyberheist-0.9.2.tar.gz"
+  sha256 "961f1df95901ecf433a6374504316e62112a06c90c1a824e6b71c407cd10bbbb"
   license "MIT"
 
   depends_on "python@3.13"
